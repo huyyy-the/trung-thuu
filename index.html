@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trung Thu Yêu Thương</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="lantern-area"></div>
+
+    <div id="main-content">
+        <h1>Chúc Mừng Trung Thu</h1>
+        <p>Gửi đến: <strong id="receiver-name">Bạn yêu quý</strong></p>
+        <p>Chúc bạn có một mùa Trung Thu ấm áp, tràn ngập tiếng cười và hạnh phúc bên gia đình!</p>
+        
+        <button onclick="promptForName()">Tùy chỉnh Lời Chúc</button>
+
+        <div id="media-area">
+            <img id="my-image" src="image.jpg" alt="Ảnh Trung Thu" style="max-width: 80%; border-radius: 10px; margin-top: 20px;">
+            
+            <audio controls autoplay loop>
+                <source src="music.mp3" type="audio/mpeg">
+                Trình duyệt của bạn không hỗ trợ thẻ audio.
+            </audio>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
